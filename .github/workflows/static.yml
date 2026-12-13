@@ -3,7 +3,7 @@ name: Deploy static content to Pages
 on:
   push:
     branches: ["main"]
-  workflow_dispatch:
+  workflow_dispatch: #Allows manual deployment through GitHub Actions.
 
 permissions:
   contents: read
